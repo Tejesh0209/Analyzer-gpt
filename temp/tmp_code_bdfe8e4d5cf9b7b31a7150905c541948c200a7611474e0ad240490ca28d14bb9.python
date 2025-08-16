@@ -1,0 +1,9 @@
+import pandas as pd
+
+# Load the dataset
+df = pd.read_csv('data.csv')
+
+# Display the top 5 rows of the dataset
+top_5_rows = df.head()
+
+print(top_5_rows)

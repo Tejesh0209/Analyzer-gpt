@@ -1,0 +1,24 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load the data
+data = pd.read_csv('iris.csv')
+
+# Extract species column
+flower_types = data['species']
+
+# Count each type of flower
+flower_counts = flower_types.value_counts()
+
+# Plot the counts
+plt.bar(flower_counts.index, flower_counts.values)
+plt.title('Counts of Each Type of Flower in Iris Dataset')
+plt.xlabel('Flower Type')
+plt.ylabel('Count')
+plt.xticks(rotation=45)
+plt.tight_layout()
+
+# Save the plot
+plt.savefig('output.png')
+
+print("Bar graph of types of flowers has been saved as 'output.png'.")

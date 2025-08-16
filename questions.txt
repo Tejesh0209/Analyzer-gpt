@@ -1,0 +1,5 @@
+
+Who are the top 5 companies with the most customers?
+How many customers subscribed per year
+Can we segment customers by city and see which cities have the most active subscriptions?
+Are there any duplicate customer records (same email or phone number)?
